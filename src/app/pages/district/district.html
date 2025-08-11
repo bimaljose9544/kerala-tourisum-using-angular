@@ -1,0 +1,14 @@
+<div class="container">
+    <div class="row">
+        @for (d of district; track d.id) 
+        {
+            <div class="col-md-4 mb-4">
+            <app-card 
+            [title]=d.title
+                   [imglink]=d.imglink
+                         [desk]=d.desk
+                ></app-card>
+                </div>
+        }
+    </div>
+</div>
